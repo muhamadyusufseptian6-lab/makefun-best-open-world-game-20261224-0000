@@ -4,7 +4,7 @@
 ![](https://make.fun/badge/best-open-world-game-20261224-0000/muhamadyusufseptian6-lab/makefun-best-open-world-game-20261224-0000/rank.svg)
 ![](https://make.fun/badge/best-open-world-game-20261224-0000/muhamadyusufseptian6-lab/makefun-best-open-world-game-20261224-0000/reward.svg)
 
-Bounty: https://make.fun/bounty/best-open-world-game-20261224-0000
+Bounty: [Make the best open world game on make.fun](https://make.fun/bounty/best-open-world-game-20261224-0000)
 
 An open-world courier game for desktop browser, played with keyboard and
 mouse from static files with no network request. You are the island courier
